@@ -1,0 +1,94 @@
+@font-face {
+    font-family: Figtree;
+    src: url(assets/fonts/Figtree-VariableFont_wght.ttf) ;
+}
+
+@font-face {
+    font-family: Figtree_italic;
+    src: url(assets/fonts/Figtree-Italic-VariableFont_wght.ttf) ;
+}
+
+:root {
+    --yellow : hsl(47, 88%, 63%);
+    --white : hsl(0,0%, 100%);
+    --black : black; 
+    --gray500 : hsl(0,0%, 42%);
+    --gray900 : hsl(0,0,7%)
+}    
+
+html, body {
+    font-family: Figtree, Figtree_italic, sans-serif;
+    background-color: var(--yellow);
+    height: 100vh;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+main {
+    background-color: var(--white);
+    box-shadow: 5px 5px 0px 1px #000000;
+    border-radius: 5%;
+    border: 1px solid var(--black);
+    margin-block-end: 2rem;
+    display: flex;
+    flex-direction: column;
+    padding-block: 1.5rem;
+    padding-inline: 1.5rem;
+    max-width: 23rem;
+    max-height: 32rem;
+    gap: 1.5rem;
+}
+
+img {
+    width: 100%;
+    border-radius: 5%;
+    max-height: 14rem;
+    max-width: 20.5rem;
+}
+
+data{
+    color : var(--black);
+    background-color: var(--yellow);
+    border-radius: 7%;
+    font-weight: 900;
+    padding-block: 0.25rem;
+    padding-inline: 0.5rem;
+    text-align: center;
+    display: block;
+    margin-block-end: 1rem;
+    max-width: fit-content;
+}
+
+time {
+    font-size: 16px;
+    font-weight: 500;
+    display: block;
+}
+
+h1 {
+    font-size: 1.5rem;
+    font-weight: 900;
+}
+
+footer{
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+footer img {
+    aspect-ratio: 1/1;
+    max-width:2.5rem;
+}
+
+footer small {
+    font-weight: 900;
+}
