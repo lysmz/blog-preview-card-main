@@ -79,6 +79,17 @@ h1 {
     font-weight: 900;
 }
 
+h1 a {
+    cursor: pointer;
+    text-decoration: none;
+    color: #000000;
+}
+
+h1 a:hover {
+    color: var(--yellow);
+    text-decoration: none;
+}
+
 footer{
     display: flex;
     align-items: center;
